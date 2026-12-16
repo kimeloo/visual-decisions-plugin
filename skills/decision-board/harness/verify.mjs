@@ -1,4 +1,4 @@
-// Static check of built pages with a one-line summary (no browser). Light/dark and console errors are not covered: look at one page by eye.
+// Static check of built pages with a one-line summary (no browser). This is the only pre-announce check; rendering is not inspected.
 // Usage: node <skill>/harness/verify.mjs <work dir>
 // Checks: common CSS/JS wiring, duplicate decision keys, keys ending in `note`, keys not starting with the file name, control names without a dot, default-checked radios, fewer than 2 options, inline defer scripts, /api responses if the server is up
 import { readFile } from 'node:fs/promises';

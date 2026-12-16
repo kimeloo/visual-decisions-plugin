@@ -44,7 +44,7 @@ node skills/decision-board/harness/selftest.mjs
 
 - `harness/`나 `templates/`를 고쳤다면 `selftest.mjs`가 통과해야 한다.
 - 화면(`harness/public/`)을 고쳤다면 실제 브라우저에서 라이트와 다크 모두 확인한다. 자동 테스트는 화면 렌더링을 검사하지 않는다.
-- 만든 페이지는 `node skills/decision-board/harness/verify.mjs <작업 폴더>`로 정적 검사를 한다.
+- 만든 페이지는 `node skills/decision-board/harness/verify.mjs <작업 폴더>`로 정적 검사를 한다. 에이전트가 사용자에게 알리기 전에 하는 검증은 이것뿐이며, 브라우저 조작이나 스크린샷은 하지 않는다. (위 `harness/public/` 확인은 이 저장소를 고치는 사람의 몫이다.)
 
 ## 문서 언어 규칙
 

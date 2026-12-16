@@ -79,11 +79,8 @@ If the user only wants to see something and nothing needs deciding, build pages 
 
 ### 6. Verify (before telling the user)
 
-- `node <skill>/harness/verify.mjs <work dir>` checks decision keys, control names, default-checked radios, wiring and server responses in one go. Fix on FAIL.
-- Browser check, decided per session (ask the user if unclear; B can be better for risky UI changes):
-  - **A. The user checks.** Add a checklist decision (`pN.check`, checkbox list) of every UI item you could not verify yourself and ask them to tick what they confirmed; unticked items are what to fix.
-  - **B. You check.** Open one page with your own browser tool (own tab; never the user's system browser; close only tabs you opened): light, dark and every other toggle; console errors 0; screenshot crop failures (`.crop-box.broken`) 0.
-- Test saving: back up `answers.json`, pick one option, confirm it was saved, restore the backup.
+- `node <skill>/harness/verify.mjs <work dir>` is the whole check: decision keys, control names, default-checked radios, wiring and server responses. Fix on FAIL, then announce.
+- Do not open a browser, take screenshots, drive the page with any tool, or hand-test saving. Rendering and saving belong to the harness, which `selftest.mjs` already covers; the user sees the real page when they open it and reports anything off in a memo.
 
 ### 7. Announce
 

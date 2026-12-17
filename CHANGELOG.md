@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased] - 2026-11-24
+## [v1.1.0] - 2026-12-17
 
 ### Added
 - `decision-board` skill 추가 — 여러 결정을 로컬 HTML 페이지로 한 번에 묻고, 선택지 목업을 나란히 비교하며 라디오·체크박스·메모로 답할 수 있음. 답은 서버가 작업 폴더의 `answers.json`에 바로 저장

@@ -56,7 +56,7 @@ node skills/decision-board/harness/selftest.mjs
 
 1. `.claude-plugin/plugin.json`의 `version`을 올린다. 올리지 않으면 설치한 PC에 변경이 반영되지 않는다.
 2. `CHANGELOG.md`의 `[Unreleased]` 블록 제목을 `[vX.Y.Z]`로 바꾸고 날짜를 갱신한다.
-3. 변경을 `main`에 병합한 뒤 `vX.Y.Z` 태그를 만든다.
+3. 변경을 `main`에 병합한다. `plugin.json`의 버전이 바뀐 병합이면 `.github/workflows/release-tag.yml`이 `vX.Y.Z` 태그와 GitHub Release(노트는 CHANGELOG의 해당 블록)를 자동으로 만든다. 같은 태그가 이미 있으면 건너뛴다.
 4. 마켓플레이스 저장소는 수정하지 않는다. 설치한 PC는 `claude plugin marketplace update kimeloo`와 `claude plugin update visual-decisions@kimeloo`로 받는다.
 
 버전 규칙은 Semantic Versioning을 따른다. 동작이 바뀌지 않는 수정은 패치, 기능 추가는 마이너, 기존 호출 방식이나 저장 형식이 깨지는 변경은 메이저로 올린다.
